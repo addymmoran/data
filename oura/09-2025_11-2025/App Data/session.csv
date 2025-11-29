@@ -1,0 +1,2 @@
+id;day;end_datetime;heart_rate;heart_rate_variability;mood;motion_count;start_datetime;type
+1d6af0dc-0a3a-4ca9-9ef3-3f434a8b49c1;2025-11-13;2025-11-13T15:17:11.213-07:00;{"interval": 5.0, "items": [null, null, null], "timestamp": "2025-11-13T15:17:07.972-07:00"};{"interval": 5.0, "items": [null, null, null], "timestamp": "2025-11-13T15:17:07.972-07:00"};worse;{"interval": 5.0, "items": [0.0, 27.0, 43.0], "timestamp": "2025-11-13T15:17:07.972-07:00"};2025-11-13T15:17:07.972-07:00;meditation

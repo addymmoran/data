@@ -1,0 +1,64 @@
+id;day;optimal_bedtime;recommendation;status
+b373615a-61ba-4b7f-865f-835ba2bea245;2025-09-13;;;not_enough_nights
+6ae4b7e1-ff77-49ae-9ac1-f68ea07c42a4;2025-09-14;;;not_enough_nights
+9d0a21cc-c581-4183-8f70-7d775cf9886f;2025-09-17;;;not_enough_nights
+675edfc3-8962-4160-80e3-87659d12ae29;2025-09-18;;;not_enough_nights
+3b92dd8b-4308-4b85-80d0-cfc846ef4323;2025-09-19;;;not_enough_nights
+3fa241b2-a5a6-4987-990d-2c3f564eea71;2025-09-20;;;not_enough_nights
+7c078744-8ee0-47dc-bd3b-6ae2cc3af2b2;2025-09-21;;;not_enough_nights
+03101642-2004-4e38-8e80-c481c1391a50;2025-09-22;;;not_enough_nights
+39e58878-a9b8-438e-a8fa-117d508e31e2;2025-09-23;;;not_enough_nights
+495803d3-42d7-4afa-a792-d4e9313098d1;2025-09-24;;;not_enough_nights
+5a3b444f-2968-42a7-aab9-a542a71f7b46;2025-09-25;{"day_tz": -21600, "end_offset": -9900, "start_offset": -15300};follow_optimal_bedtime;optimal_found
+e8484878-1f47-4964-b1fc-4c4d96eb1825;2025-09-26;{"day_tz": -21600, "end_offset": -9900, "start_offset": -15300};follow_optimal_bedtime;optimal_found
+345e879c-fdac-455f-9882-51001445638b;2025-09-27;{"day_tz": -21600, "end_offset": -9900, "start_offset": -15300};follow_optimal_bedtime;optimal_found
+fed15ad3-4759-45e4-93ae-f6e851e6b937;2025-09-28;{"day_tz": -21600, "end_offset": -9900, "start_offset": -15300};follow_optimal_bedtime;optimal_found
+8955f94b-12d6-43c4-ab5c-62166e4cfa26;2025-09-30;{"day_tz": -21600, "end_offset": -10800, "start_offset": -15300};follow_optimal_bedtime;optimal_found
+3862dc52-f8c6-45d1-bbd9-4deecc14f333;2025-10-01;{"day_tz": -21600, "end_offset": -10800, "start_offset": -15300};follow_optimal_bedtime;optimal_found
+4cad7b77-5903-4cae-9608-ce0b0fa94771;2025-10-03;;earlier_bedtime;only_recommended_found
+90c8f66f-b045-42bd-bfa2-3ac2ece64ae8;2025-10-04;;earlier_bedtime;only_recommended_found
+6d861399-b4e5-4a6d-9738-d55cf2fbfb96;2025-10-05;;earlier_bedtime;only_recommended_found
+216c3738-53d2-4855-88b4-5df96d8dca14;2025-10-06;;earlier_bedtime;only_recommended_found
+d354c544-03af-4276-a185-9f132600eb99;2025-10-07;;earlier_bedtime;only_recommended_found
+b6cc5ea8-e821-4d13-adf6-7a996bf02e91;2025-10-08;;earlier_bedtime;only_recommended_found
+cddc1e1e-3674-4fef-a40b-052c11c830f8;2025-10-09;;earlier_bedtime;only_recommended_found
+c78885ea-88fd-4793-8bc2-ac76afd97308;2025-10-10;{"day_tz": -21600, "end_offset": -9000, "start_offset": -12600};follow_optimal_bedtime;optimal_found
+9ddc8d41-b631-4610-ab31-310fcc90b263;2025-10-11;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+ceb004d9-0520-453e-8faa-0a4c9350736d;2025-10-12;{"day_tz": 7200, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+156cb354-a2a7-4e96-a663-24c81490ef80;2025-10-13;{"day_tz": 7200, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+44031201-aa6a-4db6-91d2-b60a289ff166;2025-10-15;{"day_tz": 7200, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+3462561c-dd58-482f-8493-d9442ae1ad98;2025-10-16;{"day_tz": 7200, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+8a8b1797-a5a1-4931-ba39-a62f5c5b7035;2025-10-17;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+103252d5-7dbd-482d-998b-ef934fc9f169;2025-10-18;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+5dfcf2f3-82d7-4a50-9bc9-9d64acd72727;2025-10-20;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+33166248-71f4-40f4-8da9-de4e94df2aa2;2025-10-21;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+bef3416c-7fbe-42b5-8335-7dcebab79308;2025-10-22;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+d229478d-48ad-4f6d-8d2b-a7b06b35d4b3;2025-10-23;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+8033f2b9-fe72-4cb4-8b16-dcc22408e668;2025-10-24;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+3da93624-9402-4a70-8289-d5eb63094488;2025-10-25;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+3fba2357-02e4-4bbc-9304-e42696a4f6fa;2025-10-26;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+2b158644-f428-49a3-ad73-c1480ad2f907;2025-10-27;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+6677f5dd-499d-4934-863e-d3dcd3d73381;2025-10-28;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+7be4fa73-6a81-4c84-9ff3-a692fecdb00a;2025-10-29;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+955c7249-051c-436a-b1c0-aebd2466469f;2025-10-30;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+0e6a299b-3669-43af-929d-6d8723c1e156;2025-10-31;{"day_tz": -21600, "end_offset": -11700, "start_offset": -15300};follow_optimal_bedtime;optimal_found
+abe09e6a-a8ae-4e5a-9bb8-e561e9f4a70f;2025-11-01;{"day_tz": -21600, "end_offset": -11700, "start_offset": -15300};follow_optimal_bedtime;optimal_found
+e46b0f9a-c228-46c7-b405-c1eed8891394;2025-11-02;{"day_tz": -21600, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+b53ec315-90ed-46c2-a963-d3efa8659549;2025-11-03;{"day_tz": -25200, "end_offset": -11700, "start_offset": -15300};follow_optimal_bedtime;optimal_found
+59c46020-c57b-4157-aa5b-e08553aa7874;2025-11-04;{"day_tz": -25200, "end_offset": -11700, "start_offset": -15300};follow_optimal_bedtime;optimal_found
+1c003c2e-1a13-4eee-95f7-d896220f3576;2025-11-05;{"day_tz": -25200, "end_offset": -11700, "start_offset": -16200};follow_optimal_bedtime;optimal_found
+142d1b26-1d40-4986-9649-2c5e89f997fc;2025-11-06;{"day_tz": -25200, "end_offset": -12600, "start_offset": -18000};follow_optimal_bedtime;optimal_found
+dd4af16c-776a-4b49-a36f-c9c4025e3752;2025-11-07;{"day_tz": -25200, "end_offset": -9000, "start_offset": -12600};follow_optimal_bedtime;optimal_found
+93b217af-383a-41dc-9699-890fd57561b9;2025-11-08;{"day_tz": -25200, "end_offset": -14400, "start_offset": -18000};follow_optimal_bedtime;optimal_found
+49018f71-98f3-4980-961c-e8d63b1b0151;2025-11-09;{"day_tz": -25200, "end_offset": -14400, "start_offset": -18000};follow_optimal_bedtime;optimal_found
+34552bdb-f2eb-4a60-8735-4885a9c28bb3;2025-11-10;{"day_tz": -25200, "end_offset": -14400, "start_offset": -18000};follow_optimal_bedtime;optimal_found
+828f53fe-aa8f-49d0-b9f4-34c02ca109c9;2025-11-11;{"day_tz": -25200, "end_offset": -14400, "start_offset": -18000};follow_optimal_bedtime;optimal_found
+c3e46b00-8119-44de-80e7-75047b44ad22;2025-11-12;{"day_tz": -25200, "end_offset": -13500, "start_offset": -18900};follow_optimal_bedtime;optimal_found
+4768e16c-34c5-4d3c-82f0-9644aeb2dc73;2025-11-13;{"day_tz": -25200, "end_offset": -13500, "start_offset": -18900};follow_optimal_bedtime;optimal_found
+f7a9d679-ff75-4216-bbde-cd240750fe0e;2025-11-14;{"day_tz": -25200, "end_offset": -13500, "start_offset": -18900};follow_optimal_bedtime;optimal_found
+37b1f40f-ec3e-4709-a8f4-2b48449eeb72;2025-11-15;{"day_tz": -25200, "end_offset": -13500, "start_offset": -18900};follow_optimal_bedtime;optimal_found
+1cef5e5b-9d19-464a-bb5e-0fd9995bf737;2025-11-16;{"day_tz": -25200, "end_offset": -13500, "start_offset": -18900};follow_optimal_bedtime;optimal_found
+9df2ec0b-2969-4c53-88b5-1186769c3e69;2025-11-18;{"day_tz": -25200, "end_offset": -13500, "start_offset": -18900};follow_optimal_bedtime;optimal_found
+aefe6fb8-36d2-4973-b185-548b4e67a7b0;2025-11-19;{"day_tz": -25200, "end_offset": -13500, "start_offset": -18900};follow_optimal_bedtime;optimal_found
+316ddb64-18bc-45d4-8f29-63376c8ef8ea;2025-11-20;{"day_tz": -25200, "end_offset": -13500, "start_offset": -18900};follow_optimal_bedtime;optimal_found
+4bd09f38-04c5-4a0b-8602-31707c00e407;2025-11-21;{"day_tz": -25200, "end_offset": -13500, "start_offset": -18900};follow_optimal_bedtime;optimal_found
